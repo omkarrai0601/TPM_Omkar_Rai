@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Rai — Product Manager</title>
+<meta name="description" content="Technical Product Manager specializing in B2B SaaS, CRM ecosystems, and AI-driven workflows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root {
+  --bg:#f8f7f4; --surface:#ffffff; --surface-2:#f2f0ec;
+  --ink:#1a1a18; --ink-2:#3d3d38; --ink-3:#6e6e66; --ink-4:#a0a098;
+  --accent:#2c4a3e; --accent-light:#3d6b5a; --accent-pale:#e8efed;
+  --rule:#e2e0db;
+  --serif:'Fraunces',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(248,247,244,0.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 48px}
+.nav-logo{font-family:var(--serif);font-size:17px;font-weight:400;color:var(--ink)}
+.nav-links{display:flex;gap:24px;list-style:none;align-items:center}
+.nav-links a{color:var(--ink-3);text-decoration:none;font-size:13px;font-weight:400;letter-spacing:0.04em;transition:color .15s}
+.nav-links a:hover{color:var(--accent)}
+
+/* LAYOUT */
+section{padding:88px 0}
+.inner{max-width:960px;margin:0 auto;padding:0 48px}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.section-title{font-family:var(--serif);font-size:34px;font-weight:400;color:var(--ink);line-height:1.2;margin-bottom:44px}
+
+/* HERO */
+#hero{padding:140px 0 96px;background:var(--surface);border-bottom:1px solid var(--rule)}
+.hero-inner{max-width:960px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:1fr 360px;gap:64px;align-items:center}
+h1{font-family:var(--serif);font-size:clamp(44px,6vw,62px);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:20px;letter-spacing:-0.01em}
+h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:16px;color:var(--ink-3);line-height:1.75;max-width:460px;margin-bottom:36px;font-weight:300}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;background:var(--accent);color:#fff;font-size:14px;font-weight:500;text-decoration:none;border-radius:4px;transition:background .15s}
+.btn-primary:hover{background:var(--accent-light)}
+.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;background:transparent;color:var(--ink-2);font-size:14px;font-weight:400;text-decoration:none;border:1px solid var(--rule);border-radius:4px;transition:border-color .15s}
+.btn-secondary:hover{border-color:var(--ink-3)}
+.kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.kpi{background:var(--surface);padding:22px 20px;text-align:center}
+.kpi-num{font-family:var(--serif);font-size:30px;font-weight:400;color:var(--accent);line-height:1;margin-bottom:4px}
+.kpi-label{font-size:11px;color:var(--ink-4);font-weight:400;line-height:1.4;letter-spacing:0.02em}
+.hero-contact-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+.contact-link{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-3);text-decoration:none;transition:color .15s}
+.contact-link:hover{color:var(--accent)}
+.contact-link svg{width:14px;height:14px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.8}
+
+/* ABOUT */
+#about{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:2fr 1fr;gap:56px}
+.about-body{font-size:16px;color:var(--ink-2);line-height:1.85;font-weight:300}
+.about-body p+p{margin-top:18px}
+.about-body strong{font-weight:500;color:var(--ink)}
+.skill-group{margin-bottom:24px}
+.skill-group-label{font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-4);margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{padding:5px 11px;border:1px solid var(--rule);border-radius:3px;font-size:12px;color:var(--ink-3);background:var(--surface);transition:border-color .15s,color .15s}
+.tag:hover{border-color:var(--accent);color:var(--accent)}
+
+/* EXPERIENCE */
+#experience{background:var(--surface);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.exp-item{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:40px 0;border-bottom:1px solid var(--rule)}
+.exp-item:first-child{padding-top:0}
+.exp-item:last-child{border-bottom:none;padding-bottom:0}
+.exp-company{font-family:var(--serif);font-size:17px;font-weight:400;color:var(--ink);margin-bottom:4px}
+.exp-role{font-size:12px;font-weight:500;color:var(--accent);margin-bottom:6px;display:block}
+.exp-period{font-size:12px;color:var(--ink-4);margin-bottom:4px;display:block}
+.exp-location{font-size:12px;color:var(--ink-4);display:block}
+.exp-headline{font-size:15px;font-weight:500;color:var(--ink);margin-bottom:12px;line-height:1.4}
+.exp-achievements{list-style:none}
+.exp-achievements li{padding:11px 0;border-bottom:1px solid var(--rule);display:flex;gap:12px;font-size:14px;color:var(--ink-2);line-height:1.65;font-weight:300}
+.exp-achievements li:last-child{border-bottom:none}
+.ach-dot{width:5px;height:5px;border-radius:50%;background:var(--accent);flex-shrink:0;margin-top:8px}
+.metric{display:inline-block;margin-left:6px;padding:1px 8px;background:var(--accent-pale);border-radius:10px;font-size:11px;font-weight:500;color:var(--accent)}
+
+/* PROJECTS */
+#projects{background:var(--bg)}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project-card{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:28px;transition:border-color .2s,transform .2s}
+.project-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.project-type{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-4);margin-bottom:10px}
+.project-name{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);margin-bottom:10px}
+.project-desc{font-size:13px;color:var(--ink-3);line-height:1.7;margin-bottom:18px;font-weight:300}
+.stack{display:flex;flex-wrap:wrap;gap:5px}
+.stack span{padding:3px 9px;background:var(--surface-2);border-radius:3px;font-size:11px;color:var(--ink-3);font-weight:400}
+.project-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:12px;font-weight:500;color:var(--accent);text-decoration:none;transition:gap .15s}
+.project-link:hover{gap:9px}
+.project-link svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;flex-shrink:0}
+
+/* EDUCATION */
+#education{background:var(--surface);border-top:1px solid var(--rule)}
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.edu-card{padding:22px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);transition:border-color .15s}
+.edu-card:hover{border-color:var(--accent)}
+.edu-degree{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:4px;line-height:1.4}
+.edu-inst{font-size:12px;color:var(--ink-3);margin-bottom:10px}
+.edu-pill{display:inline-block;padding:3px 10px;background:var(--accent-pale);border-radius:10px;font-size:11px;font-weight:500;color:var(--accent)}
+
+/* DESIGN */
+#design{background:var(--bg);border-top:1px solid var(--rule)}
+.design-layout{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
+.design-embed-box{border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--surface)}
+.design-embed-box iframe{width:100%;height:680px;border:none;display:block}
+.design-flows{list-style:none;margin-bottom:24px}
+.design-flows li{padding:14px 0;border-bottom:1px solid var(--rule);display:flex;gap:12px;align-items:flex-start}
+.design-flows li:last-child{border-bottom:none}
+.flow-num{font-family:var(--serif);font-size:18px;font-weight:400;color:var(--accent);line-height:1;min-width:24px;margin-top:2px}
+.flow-title{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:3px}
+.flow-desc{font-size:12px;color:var(--ink-3);line-height:1.55;font-weight:300}
+.flow-badge{display:inline-block;margin-top:5px;padding:2px 8px;background:var(--accent-pale);border-radius:10px;font-size:11px;font-weight:500;color:var(--accent)}
+.design-actions{display:flex;flex-direction:column;gap:10px}
+.design-dl-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;background:var(--accent);color:#fff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:500;transition:background .15s}
+.design-dl-btn:hover{background:var(--accent-light)}
+.design-dl-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;flex-shrink:0}
+.design-drive-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;background:transparent;color:var(--ink-2);text-decoration:none;border:1px solid var(--rule);border-radius:4px;font-size:13px;font-weight:400;transition:border-color .15s,color .15s}
+.design-drive-btn:hover{border-color:var(--accent);color:var(--accent)}
+.design-drive-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;flex-shrink:0}
+
+.update-tip{margin-top:20px;padding:14px 16px;border-left:2px solid var(--accent);background:var(--accent-pale);border-radius:0 4px 4px 0}
+.update-tip p{font-size:12px;color:var(--ink-3);line-height:1.6;font-weight:300}
+.update-tip strong{color:var(--accent);font-weight:500}
+
+/* FOOTER */
+footer{background:var(--ink);color:rgba(255,255,255,0.45);padding:48px;text-align:center}
+.footer-name{font-family:var(--serif);font-size:22px;font-weight:300;color:#fff;margin-bottom:8px}
+.footer-sub{font-size:13px;margin-bottom:20px}
+.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.footer-links a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:13px;transition:color .15s}
+.footer-links a:hover{color:#fff}
+.footer-copy{margin-top:24px;font-size:12px;opacity:0.35}
+
+/* FADE */
+.fade-in{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.fade-in.visible{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:780px){
+  nav{padding:0 24px}
+  .nav-links{display:none}
+  .inner{padding:0 24px}
+  .hero-inner{grid-template-columns:1fr;gap:40px;padding:0 24px}
+  .about-grid,.design-layout{grid-template-columns:1fr}
+  .projects-grid,.edu-grid{grid-template-columns:1fr}
+  .exp-item{grid-template-columns:1fr;gap:12px}
+  footer{padding:40px 24px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Omkar Rai</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#design">Design Work</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-left fade-in">
+      <h1>Technical<br><em>Product</em><br>Manager</h1>
+      <p class="hero-sub">Developer-turned-Product Manager with a background in full-stack engineering and data analytics — now leading product at Kraya across a 30+ person team, turning complex workflows into measurable outcomes.</p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn-primary">View my work</a>
+      </div>
+      <div class="hero-contact-row">
+        <a href="mailto:raiomkarr6@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+          raiomkarr6@gmail.com
+        </a>
+        <a href="https://github.com/omkarrai0601" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          github.com/omkarrai0601
+        </a>
+        <span class="contact-link">
+          <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Delhi, India
+        </span>
+      </div>
+    </div>
+    <div class="fade-in" style="transition-delay:0.15s">
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-num">3+</div><div class="kpi-label">Years experience</div></div>
+        <div class="kpi"><div class="kpi-num">70%</div><div class="kpi-label">Manual effort reduced</div></div>
+        <div class="kpi"><div class="kpi-num">100+</div><div class="kpi-label">B2B clients served</div></div>
+        <div class="kpi"><div class="kpi-num">25%</div><div class="kpi-label">Engineering velocity gain</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="inner">
+    <div class="eyebrow fade-in">About</div>
+    <h2 class="section-title fade-in">Builder, analyst, and product thinker</h2>
+    <div class="about-grid">
+      <div class="about-body fade-in">
+        <p>I started my career as a <strong>Full-Stack Developer</strong>, then moved into <strong>data engineering and analytics</strong> at GlobalLogic — and now work as a <strong>Technical Product Manager</strong> at Kraya. That path gives me something most PMs don't have: I can write precise PRDs, read and debug API integrations, build SQL pipelines, and speak engineering fluently — without needing hand-holding on technical trade-offs.</p>
+        <p>At Kraya, I lead end-to-end delivery of a WhatsApp-native CRM — managing a 30+ person cross-functional team and owning roadmap decisions that directly impact client retention and revenue.</p>
+        <p>I'm currently completing an <strong>Advanced Data Science certification at IIT Roorkee</strong> to bring predictive analytics into my product intuition, not just my dashboards.</p>
+      </div>
+      <div class="fade-in" style="transition-delay:0.1s">
+        <div class="skill-group">
+          <div class="skill-group-label">Product Strategy</div>
+          <div class="tags">
+            <span class="tag">Roadmap Ownership</span><span class="tag">PRDs & User Stories</span>
+            <span class="tag">RICE Prioritization</span><span class="tag">GTM Strategy</span>
+            <span class="tag">A/B Testing</span><span class="tag">User Research</span><span class="tag">AI Feature Prioritization</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Technical</div>
+          <div class="tags">
+            <span class="tag">REST & GraphQL APIs</span><span class="tag">Webhooks</span>
+            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">React</span><span class="tag">AWS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Data & AI</div>
+          <div class="tags">
+            <span class="tag">ETL Pipelines</span><span class="tag">Power BI</span>
+            <span class="tag">Mixpanel</span><span class="tag">Generative AI</span><span class="tag">Prompt Engineering</span>
+            <span class="tag">Machine Learning Fundamentals</span><span class="tag">Model Evaluation & Metrics</span>
+            <span class="tag">LLM Workflows</span><span class="tag">Statistical Analysis</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Tools</div>
+          <div class="tags">
+            <span class="tag">Jira</span><span class="tag">Figma</span><span class="tag">Postman</span><span class="tag">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="inner">
+    <div class="eyebrow fade-in">Experience</div>
+    <h2 class="section-title fade-in">Where I've driven impact</h2>
+    <div class="exp-item fade-in">
+      <div class="exp-meta">
+        <div class="exp-company">Kraya</div>
+        <span class="exp-role">Product Manager</span>
+        <span class="exp-period">Sep 2025 – Present</span>
+        <span class="exp-location">Delhi, India</span>
+      </div>
+      <div>
+        <div class="exp-headline">Full product lifecycle ownership for a WhatsApp-native CRM — personally managing enterprise-tier accounts with contract values of ₹50K–₹5L, and growing the sales pipeline from near-zero to 10+ qualified leads per day.</div>
+        <ul class="exp-achievements">
+          <li><span class="ach-dot"></span><span><strong>Round-Robin Lead Assignment:</strong> Manual lead distribution caused unequal workloads and slow response times. Led end-to-end delivery of a Round-Robin engine that auto-assigns incoming leads and triggers instant WhatsApp notifications to agents.<span class="metric">↓ 70% manual effort</span></span></li>
+          <li><span class="ach-dot"></span><span><strong>In-App Chat Support:</strong> Customers raising issues via external channels caused resolution delays and no CRM visibility. Designed an in-app chat widget where messages auto-create CRM tickets, agents respond in real time, and CSAT is captured on closure.<span class="metric">↑ 15% CSAT</span></span></li>
+          <li><span class="ach-dot"></span><span><strong>Call Tracking System:</strong> Managers and clients had no visibility into sales call activity. Designed and launched Call Tracking for both internal teams and 100+ B2B clients — calls logged with duration and outcome (connected / no answer / follow-up), linked to lead profiles, and surfaced in a manager dashboard for pipeline visibility and performance coaching.</span></li>
+          <li><span class="ach-dot"></span><span><strong>Webhook/API Reliability:</strong> Identified integration failures causing client churn. Oversaw delivery of a failure monitoring framework.<span class="metric">↓ 20% churn</span><span class="metric">99.9% data integrity</span></span></li>
+          <li><span class="ach-dot"></span><span><strong>Lead Sync &amp; Data Integrity:</strong> Drove integration of Meta Lead Ads and web-form APIs for 100+ B2B clients, eliminating data loss across all channels.<span class="metric">95%+ sync accuracy</span></span></li>
+          <li><span class="ach-dot"></span><span><strong>Agile Leadership:</strong> Introduced structured sprint planning and high-clarity PRDs in Jira across a 15+ person engineering team.<span class="metric">↑ 25% engineering velocity</span><span class="metric">↓ mid-sprint rework</span></span></li>
+          <li><span class="ach-dot"></span><span><strong>Enterprise Account Ownership:</strong> Personally manage the highest-value client tier — enterprise accounts contracted at ₹50,000–₹5,00,000 per engagement (3–12 month cycles) — acting as primary PM and relationship owner for 100+ B2B clients.</span></li>
+          <li><span class="ach-dot"></span><span><strong>Pipeline Growth:</strong> Scaled daily inbound lead volume from 3–4 to 10+ qualified leads through CRM workflow improvements and lead sync automation, accelerating revenue pipeline across all customer segments.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item fade-in">
+      <div class="exp-meta">
+        <div class="exp-company">GlobalLogic</div>
+        <span class="exp-role">Associate Analyst</span>
+        <span class="exp-period">Apr 2024 – May 2025</span>
+        <span class="exp-location">Gurugram, India</span>
+      </div>
+      <div>
+        <div class="exp-headline">Data engineering and product analytics for enterprise-scale deployments.</div>
+        <ul class="exp-achievements">
+          <li><span class="ach-dot"></span><span>Engineered <strong>automated ETL pipelines</strong> in Python/SQL, replacing manual reporting cycles with real-time KPI access.<span class="metric">↓ 40% reporting time</span></span></li>
+          <li><span class="ach-dot"></span><span>Built <strong>interactive Power BI dashboards</strong> enabling leadership to identify and eliminate user drop-off points in the checkout funnel.<span class="metric">↑ 15% checkout efficiency</span></span></li>
+          <li><span class="ach-dot"></span><span>Optimised <strong>SQL query performance</strong> through efficient indexing and schema design for global-scale deployments.<span class="metric">↑ 35% response speed</span></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item fade-in">
+      <div class="exp-meta">
+        <div class="exp-company">Wellbe</div>
+        <span class="exp-role">Full Stack Developer</span>
+        <span class="exp-period">Feb 2023 – Mar 2024</span>
+        <span class="exp-location">Pune, India</span>
+      </div>
+      <div>
+        <div class="exp-headline">Built and shipped scalable web applications using the MERN stack.</div>
+        <ul class="exp-achievements">
+          <li><span class="ach-dot"></span><span>Built and deployed MERN-stack web applications, translating user pain points into high-performance, modular UI components from MVP through production.</span></li>
+          <li><span class="ach-dot"></span><span>Designed and optimised <strong>RESTful APIs</strong> with efficient indexing and schema design.<span class="metric">↓ 25% latency</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="inner">
+    <div class="eyebrow fade-in">Projects</div>
+    <h2 class="section-title fade-in">Selected work</h2>
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <div class="project-type">SaaS · CRM · AI Workflows</div>
+        <div class="project-name">Shvya AI</div>
+        <p class="project-desc">A SaaS CRM with AI-assisted workflows built in a 3-member Agile team. Integrates React interfaces with Python backend services, SQL databases, and automation pipelines for real-time analytics.</p>
+        <div class="stack"><span>React</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>Gen AI</span></div>
+        <a href="http://www.shvya-ai.com/" target="_blank" class="project-link">View Project <svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </div>
+      <div class="project-card fade-in" style="transition-delay:0.1s">
+        <div class="project-type">Frontend · UI/UX · Animation</div>
+        <div class="project-name">iPhone Website Clone</div>
+        <p class="project-desc">Pixel-perfect Apple-style landing page in React.js with scroll-triggered animations and component-driven architecture — demonstrating UI/UX sensibility at a production standard.</p>
+        <div class="stack"><span>React.js</span><span>HTML</span><span>CSS</span><span>Animation</span></div>
+        <a href="https://github.com/omkarrai0601/iPhone_Website" target="_blank" class="project-link">View on GitHub <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="inner">
+    <div class="eyebrow fade-in">Education & Certifications</div>
+    <h2 class="section-title fade-in">Academic background</h2>
+    <div class="edu-grid">
+      <div class="edu-card fade-in"><div class="edu-degree">Advanced Data Science Certification</div><div class="edu-inst">IIT Roorkee</div><span class="edu-pill">In Progress</span></div>
+      <div class="edu-card fade-in" style="transition-delay:0.07s"><div class="edu-degree">Master of Computer Applications (MCA)</div><div class="edu-inst">University of Pune</div><span class="edu-pill">2023</span></div>
+      <div class="edu-card fade-in" style="transition-delay:0.14s"><div class="edu-degree">Bachelor of Computer Applications (BCA)</div><div class="edu-inst">Integral University</div><span class="edu-pill">2021</span></div>
+      <div class="edu-card fade-in" style="transition-delay:0.07s"><div class="edu-degree">Generative AI Fundamentals</div><div class="edu-inst">Google Cloud</div><span class="edu-pill">Certified</span></div>
+      <div class="edu-card fade-in" style="transition-delay:0.14s"><div class="edu-degree">Data Analysis with Python</div><div class="edu-inst">Udemy</div><span class="edu-pill">Certified</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN WORK -->
+<section id="design">
+  <div class="inner">
+    <div class="eyebrow fade-in">Product Design</div>
+    <h2 class="section-title fade-in">Figma flows from Kraya</h2>
+    <div class="design-layout">
+      <div class="design-embed-box fade-in">
+        <iframe src="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9TeW1ib2wgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgMTEgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMTAgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0NvbnRlbnRzIDEyIDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDEwIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9Db250ZW50cyAxMyAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCAxMCAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKOCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDEwIDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKOSAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjA1MDYxMjAyMDYrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjA1MDYxMjAyMDYrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0NvdW50IDMgL0tpZHMgWyA1IDAgUiA2IDAgUiA3IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjUzMQo+PgpzdHJlYW0KR2F0bT1nTikoLSZxLUNVa2EsNy9jQzJXS1o7OWYpRVFZXDRYXCxYb11dPWQ4VGdqdSRVZEIrXVw4IjZXKVpYanFiLUVVMyxhRjhDLFMoZ1dLN2FBIUpgJjNTczBpNWArMFhZXzIkTS5ccUEtJC4iQy9dcVQ8QzBnMjIjMDwncEhRU1c0OEwiLmlBI00qb0dJOjxsVWU+PiQzUjMoI1whJV8hVV8mQGM4dChrRS1XWWosYi5cZTpOWC5cY2ZoVShlT25Zb2A6Wl9rTz8yLGlNcGVTMm9bW1pObDE6cFNgKlIpW0pNIXRMTjEkS1xwIWlpWSgpNW1rNm1YYmh0bFAuQVJiOmhFUUthUzFnWS4iWnJLTWAtKjNoZEQuUlZhZj1RQCM/SmFTU2tqLGVYWltuYU9oSS5PIV9uWDdnQGglb2xKRXBmb2Y9ME1HOT5TPEJxZy4uWTc4MD1sZ2tHJ0xgLXVHaCxTTG9aMzEvRmIqN3VSR0oyYDZmaSs1ITldLSF0JlpOOmVCZyFpZDlSMXBKPVpcMk05JlJiJFtMOSJaPlElVFs7SV91PiZhWzZHa05EcWBGMSYzbSZuT2FYMFo7MnFmVDk+SmY3WzlQa2c/ZzZhRkZmXilXaEtYLlJEPzRqaSVZQSpUTm1UK2w4Ry81ZzZnazdRYkVYTD9oM2gxYVQ2UCM9b3FHOVl0c0lAQ2M/Ui0rLmtiVUZwNFk/QixlJixfdSdmRj4tWFUuZkE1b3NoMTglNzImdU1MTWxZZzZtR1ZuXG4pMzxnUiFpWkVxJzwvZWU7TyxbKF86JT1ZRURiXjBLPilWT3BKIkJpMDpEWWJOUWpeN1VNUzlrZmA0IUklPUBkKyIhPC5MUFphXlB1dGxTTSYhWnNYUGFVJSlkUCgrJF9GdGhjJVgqVUozbV5UXl4yN1pXPnBcXGZMSC0hQjMrJThcc2BBTl1YZycwV1BJMjpka3FBREdGNiM5W1ZeM2ZJJktZdV9ibi5iNlBWVlVXLSIlNl02OVhgcD8iP0Q2UCVySjMmTmNXcDw9XUlKSWZabl4pUUBuIkVoSjNhZyNWdFZZZCdaKU9UOEhLRHQ2dDlHPldvJTg6byJOayksIjxDc0FCOTNzMjxVNyVibU9hJU9GSVVNWFdjPmdMblZqQGJfO0xqclNkWWhrJmJtbUhSRUpoazY1JFVLQDhRJitfJGVMNDtoREclNkIzTSk8OyRvKD8/KFVkQmZoPE5SL0wxQ3VQaTQxKkdfKmhsQWl0XUZlaTk3cjksS0RVWkRXZ01Oc25mMmQhP11eO1FhVC0iWzkiYVo/IlpnXFIoTS49L0pNQDFMRGNXL3RFXihAS2glST4wOWVfajItTmIwNkYvTDJFL1BDKlxRQUY1TCZrTVg6T0xSIj0nY2giVyswYSJXKT5OJD0iU0JZbCFhVj0oYyxDR1ZeWCQhTXFVXDxLYjU+T11mTVY9T0RfXyFtVmFRKHVDTHJiO21RTidST2ZJaileOmE8dWJKWW0+O3EhMkUxLE8oXzo3ZyMzLG8/PjdvbUlsOkJbdWlTS2g6KFwiLS9SRywyM1JwPEkrU1oqZDMuQi5sRV1WNVVyNUFBY2ZGaXBqRzolPkMtXF1kO25lXDdrSDA+K21XSCZuYDU7QEhqSEgpJl5wL1BcXSRrODYhTywnVmAjRiY1NSNLMVkzQEMrUTIyXVIiY0tGcE1oNUMrMkJEYS4qKEplTFo1JGJDZzlRZ04lXl1GVjdiRkBCai1ZaGwnMTNGaCxRXGE8TEFwOVQoay1wV0VQMWxPcSImOkJEKVBaTjBMV1A1bj9lcllDJEpSJFRFOnJhYylFYyFoVDondDZeLlo3NCI4TkhNX0heIjlhXCNmOVE7cG1mUTQhYj9JNCpVK0MxOWc0VHJpJ28iZCIrUWxiMWhZT0RpXCMyNWsjUEgkUCw9aG5gbiYxbXFyTEcvQVZRPUgkNUBJKTg1NlhdTWE0a20kbycqJWU6V3IrSXI0YFUzPiNvNCZmLCxbMW5rT2BcJTZNRHF0VzNcKkpdPjVtT0hPMGtRTFhLXEM9L1dDbmI5Q140R05ZXkM+TycvJjFyXkNWb0lZWExCOkQxNDoxWDEqOyxEMjtEIVdgSyQ1NTlrTGxTPixfPG1TIkBdLCVSU0BXPnNrc19wYTYuKVApZ1FBTDA7JEVmN21vKkBWalFWRz9xLnBpR0pjal83USJEaEJHaDNDbylsY1o0I2NnTy9gOSwpYDVlWEI7UnIqP25PL1xUW1xVWCplM2teayZdVkZVMTIxaDtDalMzXS9vZlVDPURZK14sWyFMKShxUEssP3E2K1FnT01GIkZdbW4lKE9bVlpeV0gpMFw6YWlvWiszczUmJ1AsJ1spRkBBaCNwV0w6cF1oUWdARllcJkxJZW44YiNBQjlZYmlMaEc1XGpFIz5rI1lEbGA4NVxOQi47MSczMVpfNVI7c15ZNStVW1RmbU0zVS5IcW1CTD5WS2k/XEhvITg5UURWcVc8WGU2NSlcbltQUmt0RjFGcTpgclY2ZmNtUTpWUVNQPUJMNj1SSlhCWCo+QjQ3KV01aW8sPitEVk9VJFVzMlI9VlFydT8vX0BRWkQpL15cPFpwZWVXVSlib1VOZWZAPFM7SzxNbF9uJVZzVSJaXmZsNVlgNjRXIlFRImAxOzAhbVglLFNJaCRJcF1xM1JzKCFNYSItSlw3IkIkNlBZL29Nb2NhVk5CZjwkKCM6bW5WTjUxdEprSSooYnNZbU9eJVYrZDMpZnQvXjAnWm1OT2xiSFklWVVJRjBlKD9yRU86KC5AYFoyTEk4Q2BsYWM3VDhxdEFKZ01bNDc0N29sXyRZLUtxRC9eci0ocl0lMDpVaHNOWk07blxAJjBMaEIkUkE3Rlo5b1U1azJBOVwhNTNmSTJyKERma0hVNihzTDxpIWZhRkk5QVVBbj51SEVFSjVRcCMqXWxRNWlvQSlCcDJzJWpkREEjYUhJXytDUE9DMS9lK0FtQjciR2NEPDlET0pjbGpBVzJSZzA1cGJeTkpyOFJxIUw2c1sxQ2YsJ1NTSzVjRWNYbTc5ZClCZEwhcVBcOi1JbS8iJ2BLISJhKkRvLFdxOiEraTdJcSpVVUtUSCRQQ2Y+M1IiRCcwLidGaGctdGVKQUhTLEgpXyo1NUo7LmNoMitoRyFHUi1MLTZbZTU2T0YrQllBITAkKloyIi5cbW4/R05TLzk0ZlhQOlI+JDYuTzFwNHA2SFdwT2JdaFtrN0AjWE9QOD9rZ0dFKFxiWTdtdUI/cF8ySWV0aCVKS2hRKDw/cU1yJ2RyXlNSazM3REBOJHBnJkBGLl9fJkQiKCFrQD8hRlpDUyxXUW1DK2Mlfj5lbmRzdHJlYW0KZW5kb2JqCjEyIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDI2OTEKPj4Kc3RyZWFtCkdhdG0+OWxKZkgnIyIlQ1c2NVorZmlbMmxXQiJmQlpXUkRtSypkXEZrKXRZTlFKTDhuLSpPK2YtR11XVS9QPiNYYCw4P2pHOHBiNlpXJ3E4XWlRYV9UZzgrJk5yU01XISdiRFxqVm5Qa189ZSkzYTk2PS9LbiF1ISkpWyoxJG8wLyREQlJ0aztRWlYoaCkrbygyRFImbUVMRyIvQnJNKzRGc1lwK2hrMlMhXzw0OzIlJmdGcyk5cFpJKTAlXEJfJExyTi1WTjFyNFQjKkhcYGh0Ijs4R2NCMXFgLy5sZjJsNT9jcCpvRDtcXlMlNiYtMFs2TVAlNUhvUSIpbWVNZEErViQmL3BiTEhBMyQ7c11cbm45PlMxaThZVGlnJlFiaVZCcWRTYnJoOyk/b2BER0JXbkc8KiUobDZXMG4jbEZoITttQDg+T00yWls0PnU2Z2kjVltnbTI0W2UmMElKXERyaDdWZS89UE9gPzVBV0gwJ11IXFdZbTYkaVxycDYwUnAjSTlsXSFZXnNfaEc7LlonR3BrbyQtYTJTSkBRPTNoWiVBVDhiZlQqMkkoY3VJLkQ3Lzg0QkYtSEU5U3BCPlEmMTBXQ2pwOG5MWzcnZEllLF0xcChfQUJTSTRVQkhBOk5HSXA/XStEPi5BVjUpS29uTHBoKVxdbm9kbDYjIzA9Y1JuS1JpQFBEQFk9UkUrPWRnQENPcC5JWFpgYG1OUC1MT19tM2pDJlM1O1hdV1siUyVBUU1SQEBqbURqcjhRKFZFNS9fMiUoLCo+ODQjcS4pPixWby5NQTNcNGZxblRAJGA5XzZCdDFuVEIlbmdYPnBUN1ksWidLakw4SzVAOG9IaFBtdVMrPmVGUmUjXEVwLDpdbmlkKD1NSHRvMD1YMmJuLFpzYz8rIV1DIlcvZTpjYVFkJkBfPDk8ZEtCZTtBYU5xL0lLZj5pPlIlcVg/Wz0mYVRuJTk7Oi1iOSQpUCFtM2BfWj42XGttLk5sc1BdW0tZST1aXEZqZThYPE8kQ0AvPyNmNTNqcWIsQ10oanVIZDlLJmZOZzhxRWxEbV1cPm4oL0lRdDM/Sk5TRzApODd0TGAsbFNFIl8oIiIyI2o0MjdFYihSVj1bbkNtJ0x0YkZpT0w6az4lJzl0SCdWKnMhZXUpRzpQaGM+bkhlVzEmIiluUCU5U1hELCJiLVRUJFA9XStsbzUxK2s1OidOb0koWCklQC03Q1o+Rk0zZ2EqKz4wIzhQKmNLZW0zMVZTP2EidTBhI2U9OWQrcHAmYiJjcVZIYipCVCs4J3ArWDlsQ24qXm1GP19bVG8lNTNMOk9CUVBYQi81YmhvVDRFRTZrOU05dFQnYVxkODJFYE1qRycvTFohKmReMFh0TUMmQF5nTiY8ZSI/bEtvOjhzOCxubFRlPDEuVVkmbDBsNzJVMSNLK0RUaE5EMGAmPnQwMl5gJW5YPGxCQSs+KWYvY25ZUGJQVkBFW00yKGBuVGdpQSZZc1dFLWx0bEBeazQkIjsxSyhjMmcvNFd0NiYkQTBcQlRTWT9uLkxbRDYqRmhgTnBec0VGb3JXckUrXko0PFRXWU9DNGYrKE5DcCYrRVBeU1VgZUFYODxPSDwoZDFtJyxoPTVBI0wtUzQ5VzRkT28qQlkxN0JKIVY+XFJqKmVVPXFPWi5NWFhfcmRlJ1ZzR244aHRARixnIVVFVXRZO0hfJk00ITdZTGFCNlxeOE9BZUQmZnVyVmlBJllwQDkvTyYtQyc2cFc/YGByOT5WMmtXMDQnQSNTWixCaUxyTVFeNlhFXytkLkw0Vz9nOERTOENMTUZLVixaYzptaT1CZ05IZk1DP3NXTkFSb0JHK1pxWUckUzVaW2M7JlBwJWg3QyY9TE5sLSZFPytDWG1mJTdtZFlHLWNgaiVdckM7Y2RtVGotS1pRYCI2RSFpcyppaSkqXj4oMV1hOWJHIic5WEpwLGZqLiUsYUYjb1c/ZC4lOT5aYEBLSE8yYkteakNcR1VPLC1Yc0c3MCN0XjNsT3J1OEhPQDBgQlAsZWBSIiZWPCtHYmcuQC1PLig7P2xSUltyRVk+XmBNRmhnLVw+amssWnBrIXBMUjMvJUZxLj9yRVUvSi0vPm9RNG1pRTBUa14oY1A2Rk5oXz1hUjdfK2NCZU80PlVQOlU3TE9bWHRoYihTJT41bjxnKzRCLkk4LFFLaigmPCM4ZkNGbEEpazZJO1xhXz8+KmhHZls1RylcN2BzRmhxNFwkVEIsRlMjcGhMZkEjKC5EKD5iXzEubjM+KSUjPypELVguYmdBMmpAcF5jJEFcJSMpRVFuaW41bSUvZmU4L1xUcV1cNV1lQ0hMPFEnUi5JIjZjWCUiSEgsOidwJWUsOSlvOjtaOk5DcTU2SGZlOzJwdEcrTVNfYS9baC4zZToxa2FPbkxPckpCR19xMDUzJFtsXE5BZ0EhViFtISsiLlpUYDd1VD8hW2NSQkZwLjtCQylwdC5BK09Za0VBdXMjWHQ2PkNTRSlsTCsrXS0yPXM/S1FuVj45JUpeKkBmYzpHJTU+aFE4QERIYSVCW0xEb2whPVNPcGZRWz1mUHFxLkJFYy8rVzcwaDFnX18/IURIRT5IUSpuTUkzTjFPQ2ppPHVeNDUybmI2cmxybUsxRGx1aVgjTFVWUTBZbiNELkwxLDYjQC4wKylQT2ZRLiszWTo0bUBnRi9STkMlRSNwK2hxISVRMUpYMkEobyUzTjJNU1pBOiJQdUpqIjohUUkrKXByUHRsN1JcSy1WJGA1ODQqSTNvcHMuM3VSYi8za1xqVic3a25ATUQwbWgrYzlXKWE8bj1VbUVMPSdZMGR0N0tSJ0gtL1hGQS8mZ1YuRS1xdSQmQWNKWFUqI0tTQG81SkVEV0FdNlNgK0ZWJlQtXGxdXEJmJEheNFMnMj0xJDpGOFAlKWxcUyxqL1ZvKUc6ZVcuSEBQM01VRlwoJikqRFchcEprNEFYUzojN3I7bzxwPUxoLFAlUilJWEc4clVhJUEuKC9QW3QuOSZtN19dM2swbWVYUWZyMyJjYTc0VTNrO11tZWE2a0lqb11CVzNoZlRzLSlZKSJbO0I8LG8kOmIkOlMmXkVkaixUW1J0T2hQXGRwTF1Zc3A+Ym4jJS1qRTNsNCZBLilTbzRvOkNDUCkjOHJmM3VBVSRYLTk2MUNxLEE6RDwlQ1U2VV1fVShvViY+JmI0XmUxPjhqaD9JLlhba21eJVJUPj1ZP2ZEMlNAKFJTJltILGtwJiJaUilQW04tZWtOYVRUWSNkdExUJWEtXlJTLzVnZUIzcUdvN0BwcUhvclREcC0+dCJZYEddbWpmUVVWW20wUjxIbihXVlZBZjwnKDlBOCIydE1FIychY25SSEhUTDAxaUFWQWFRVCxPLEMxUURBTSJ1X0ZPbS9jVzZYMGdvciQiZk91ND9BbT5AcE8rNHJbSk8nRE1XLiwyLTdwTFdwYTNMViZscE91J0tOLVUuclgncE1VQTA2MVpdaW5CJyZLMjJSbS9JYW9sYFkoOj4+XFklazN1Q25lPiJcYzBBcjImaEgsaEBmX2NodFRIVlZ+PmVuZHN0cmVhbQplbmRvYmoKMTMgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjYyMgo+PgpzdHJlYW0KR2F0bT1nUUw7TCZxL0E1b01bNzBgXGQpYHBGNDMwaFYtW2c+ZGdbKyxxZzZwT3IuLVkvNGtpRT5QbXNGIS9WKV9PWSMqWFM0X0ZOWiNQOlgzOEZRYCZIIm9PSWxCbEpUQFdNby9IczopXWBUYD4hVUYrT1FoO2knTEBDXiFgWyZZOEE2X3MyJ20wPVFLNVlLTDFMbmNiRi4iYTcoI1ppNCQrajdoTi5sY05HOmtXUUMyQEVNMUdxVGo1RmsmWSFmIyxYZGVYNyxyYy5qPEZSWyNDaShxP0xdXis7PUJmIVFOQVJGZ0RHaDcsVlktImJ1NCc7TGRsVzciPSRVOGshOFMxKTJgT0tHPT90YXJHT1FnIV5EJ2lCLG4yY25VcGpYQkNVJlhaQWlIOCctZVJKbzBtc2RcSTkjSkVUaWM+Lmk1Q2RtZTNBZjlgVnVzUWVNUGYkbT8lVj47aSJpSiJQNU05b09cQjpqaWFWMVg3cHRlKSJRN1lwSj5fR2doIzdDWWM+bklCYmptR19gZ0lOc0pFO0lIJDUkXDZLU0s3JD1DaSsvWGRUdEBUSHRbTTMzSydPQGhzXiM3Tl1zMDsndS44UDVcTjw7cWUyIjFTTlgrVS8qL0FKa29zQmkmIWY/WGFQLiE2Ji84UFVwb1YoVmpURmlILFpZIU1XWiUrR2BQNlhvazcnTTZPWjJXRjwqOT9fczQuJFFlIWN0MWoqV3ApKj8wOkAlXDZtUjxyL0lULms9Mk5TcHQ8Q0tQZiJrJHVzLmlQWGktLiQoXWZNSyx1YT5WZGkhcyhFIycmaDllYWI6MiZrSnRuNl8xNCNOaG1uNUolSTUqQzYwL0xjM0d0KiguU2wqPD4pJjdPZTs4TF8/JEBcOjxuJDhwXWluNmdkZ21DcUxCWyFDWyorSlwnVjxkJXFIPT8+UThpODVxaDMoUFplRGEiVSFrOCxWPm9vXW5RSGA3bldjSiIyRiNnZk9OcSxXTzhOcUdbJ08xP05mc1U8T3AhbklqPTJTW0xSXDlvX2xYa1ssViwiOV0/Klx0PWpLV0UtPjc6XEIlNlYpbGt1YEJGbTprNFthME5hYCVUIls8SUJRRVdJP3AlVDhDU3BkUkdhPEY+U0tBYi9gQVguci1qN1IzUTU+dWQiS0ZHcitQJ0YmMEk8NDgjY1cyN3RVPFNIYzMzR0Y0Ql48TC51biksZ3VtR14tSHRYZi5KUEs4Jy1GUF9yVCUzXzNCbU5LampiZDtgIUVGSTFvQjJsYVlwOjBWOWE/KElnckdVMTRbNDtML1BzZi00OT8iU2dcWlY8KWE3WVgyKDRVOCMia1hlVCUmWVlXPiJgSmtzZWU4UjY0LThGMEoqIy40czkjbC8nZTBrdHUuPldQZlAuUWl1Lk5VKGonTV5EcDMvXUQkQFAlRFhfUGwkcEA4TFRya1goNHI0T2Q3a146N085YnQhcSxNWyxIQmpEci9KclMwYkcoPkR1dFk3Jmw8QVBqZCFLUFNmRCtFPVd0XSVWT1o0Z19EYElkRlo+QlkwXkcyXEA4Zih0QyZpXDA8QFYzKihcbTBmV2JsL0E2Q2pWO0BaJyhzX2NxTi5IQVZoKzNZRiVTKCU2X3BaMmojKyJWcyU7UjZNWVwoYF5COSFnPSs/dE0zTixTKSJZNClQTjciUipRQjhDPTojMjpKaD5IImU/STNGSiVYMFtbOC4uVWRwXGNJUU49TWQjRCYmaUtTP0ZLYFozRmNZYio9Il00JSprOUZZcjAoajpfUVYtK2crJyFdbnRbcGApXTQnMHRrRDlRVyNCcUVcS1w0N19rSCE6UnBZXylaa2ArZ1E8LD89PCs7bGpEKUxFU3I4OEZlcWNHbkFjUF8payhrX3AkOFwnbzMtNjxOV1lKVGssLV5jUzBpRSdxL1ssV0gmLDBxZ11wK2M2XzVRRylPUWtgamM3LCZwQUgvJU5ONnRnUUFbQ2M6WzhpOGxKaClJWCRpZlpcXD0yTS9RSUM4VUlEJ1pKY0M4PjpJbGAqQUk1NkMtOSw6akJWSTlEYjdCRkNBcFpmcUhTRDZMcDAoViReaVJpaTJHYW9aQS83UkZpTEQmMk0iX2pNSTE/VVQqVTRoLyEsUjBudDdzdUZ1Ny8hLWZObD1xUz1kb3VIVWVNK1k5Ki1QT1Jpb1xPOW9ydTwtSExTZi0zV1tRVWNgSy1pajslQSY3IUd0PVNDRkREKmwkN080THM8I2doJWdeO1RGdDEodVtuOyhtakNFYXE3QjtiTj8tOFEjRF45I1E1NWFqP0FzXEpfWCxnal5AVSomI3FnLGMlWXU0IUAla2x1P1UtTmxNblkrYl9fc1hAM0RPTi5MUHE3N111LkU5LTE2NkRPZF0jcXJBZ0FoPz9sJHRoMXJLSjgmM04qaTtKXm5QXDJJbiNIKmdIRzJKLE5dQEVMXyFlJ1g2TEw6JyhCIWknZighUVBJRG9NVVsnJzY8Qm1qXTRlIiZjYV1oX0ZXZ1YhNm8tVGBmSERbdUdidT9UWG9lZTM8ZyQnT0xsVnBvakt1c1RpSTMub0pBNi8zTFg/UExUO1JSXHAvKjBHXlgsZ21Eb3V0PUk6YyRXNEF0by48QjtbKFU8LjFKJldfX2NXOlg8IjRWUSpGKVdfXnJAVC1nUjYnQGVKMGwzaWxXXi43P3IiUiwpRD9mSCRccWIoRk8uZTcrW15cKWUvY3UwRVVwL0lBM0dXbGhbbEcjJHBeQWQ8QD82XjFacnNBU0QyZj1FLmoxNDNpOTFkJS5POyw7MDZwXjtpSEwpXTk5MWJAW21JKT8lJm8zVEAmSV5qTU9pVDtHaXQ7USdcNkB0SU4oOEVWME9hWCw6VzAlVjUhPkdCSHVNQkxgXVpRbSphO2FATCInTzBnOmBFLihza0ZEcFdOWiRdOVcjRUk+ZmtYRjwqSmQvcS4zPWlBPydALCJaUzxYKkBdYGcyO2dLaTtwOSFGODxjMVVfdCYlSmMyLmhGXUtldUVnJ2E1cmI0PUw/LyUyR2hzXydiaFJFMTxOMz9xdVUiQTFHMmslQFpscWJDT1ImP1xXKmdsO2dHciE5ZTo/PzMoTyJQcTs9dHRraDNEOlxGMGI4Ky8yW15fKWdSYio5SzdmKGxkbSpoZmUqMWEySDRsZT5eQStaUm5QLFczSHUvZnQsNkVaQz1zRD5nWGknIUMjXEpxWUk3dTgmLV1aaCJhWCw6cG9oRW5sXz5UVkVmPzA5Uk0zITI9cUFWUDhGJWNnNjNuNk9ORGBndTBBUi4xVGYzR1BULCU3Kllfc28hV1ouWkxeQWdrWkdwI2lAcEdAZktnKGQ8SSpyck1hUCwpbU0oNDI+LSFbSiIqRFZnZDg/TWxQJ0FKLD9FP0onMFBMJl1lcGQjXCdDXHFlQSpcbWQxUEJOMz0hM18jclJoWy9dXTAmPVwjPWUtJ15bbk1CdTVxRT1hXWVxWV5tJ2l0Pj5CUkgwM34+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTQKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMTIgMDAwMDAgbiAKMDAwMDAwMDIxOSAwMDAwMCBuIAowMDAwMDAwMzMxIDAwMDAwIG4gCjAwMDAwMDA0MDggMDAwMDAgbiAKMDAwMDAwMDYxMyAwMDAwMCBuIAowMDAwMDAwODE4IDAwMDAwIG4gCjAwMDAwMDEwMjMgMDAwMDAgbiAKMDAwMDAwMTA5MiAwMDAwMCBuIAowMDAwMDAxMzUzIDAwMDAwIG4gCjAwMDAwMDE0MjUgMDAwMDAgbiAKMDAwMDAwNDA0OCAwMDAwMCBuIAowMDAwMDA2ODMxIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPGQ0YTczM2ZkYWM5MjE0OTg4NDlmNDkwNTdiNjkwZGRmPjxkNGE3MzNmZGFjOTIxNDk4ODQ5ZjQ5MDU3YjY5MGRkZj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gOSAwIFIKL1Jvb3QgOCAwIFIKL1NpemUgMTQKPj4Kc3RhcnR4cmVmCjk1NDUKJSVFT0YK" title="Omkar Rai Product Design Portfolio"></iframe>
+      </div>
+      <div class="fade-in" style="transition-delay:0.1s">
+        <ul class="design-flows">
+          <li>
+            <span class="flow-num">01</span>
+            <div>
+              <div class="flow-title">Round-Robin Lead Assignment</div>
+              <div class="flow-desc">Auto-assigns inbound leads across agents with instant WhatsApp notifications — eliminating manual distribution.</div>
+              <span class="flow-badge">↓ 70% manual effort</span>
+            </div>
+          </li>
+          <li>
+            <span class="flow-num">02</span>
+            <div>
+              <div class="flow-title">In-App Chat Support</div>
+              <div class="flow-desc">Customer messages create CRM tickets automatically. Agents respond live; CSAT is captured on resolution.</div>
+              <span class="flow-badge">↑ 15% CSAT</span>
+            </div>
+          </li>
+          <li>
+            <span class="flow-num">03</span>
+            <div>
+              <div class="flow-title">Call Tracking System</div>
+              <div class="flow-desc">Every call logged with outcome, duration, and follow-up status — surfaced in a manager dashboard for full pipeline accountability.</div>
+              <span class="flow-badge">100+ B2B clients</span>
+            </div>
+          </li>
+        </ul>
+        <div class="design-actions">
+          <a href="product_design.pdf" download="Omkar_Rai_Product_Design.pdf" class="design-dl-btn">
+            <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Design Portfolio
+          </a>
+          <a href="https://drive.google.com/file/d/1CIYzUfoYDCSAVbRxWz7UQvRyqZd9dUwX/view?usp=sharing" target="_blank" class="design-drive-btn">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            View on Google Drive
+          </a>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-name">Omkar Rai</div>
+  <p class="footer-sub">Technical Product Manager · Delhi, India</p>
+  <div class="footer-links">
+    <a href="mailto:raiomkarr6@gmail.com">raiomkarr6@gmail.com</a>
+    <a href="https://github.com/omkarrai0601" target="_blank">GitHub</a>
+  </div>
+  <p class="footer-copy">© 2025 Omkar Rai</p>
+</footer>
+
+<script>
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)} });
+},{threshold:0.08});
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
